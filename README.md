@@ -1,5 +1,5 @@
 # EX No.3.2. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE: 04-11-26
 ## AIM:
 To create a 3D model from given orthographic projection.
 
@@ -10,38 +10,73 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+1. Open Autodesk Fusion 360 and create a new design.
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+2. Click on Create Sketch and select the XY Planeto start drawing
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+<img width="857" height="466" alt="image" src="https://github.com/user-attachments/assets/d5aec192-5b68-45c2-af42-a073598a36b1" />
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
+3. Using the Line and Arc tools, draw the outer profile ofthe base plate according to the top
+view. Create the rounded ends using radius R60 mm and connectthem with straight lines.
+Set the overall length to 420 mm and width to 150 mm.
+<img width="586" height="487" alt="image" src="https://github.com/user-attachments/assets/71666061-1240-463e-a4f6-0c14ff05b2cd" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+4. Draw two circles Of diameter ø40 mm at the two end positions, keeping the distance
+between their centres as 300 mm. Draw another circle Of diameter Ø20 mm at the centre
+position as shown in the drawing.
 
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
+5. Click on Finish Sketch and use Extrude to give the base plate a thickness Of 30 mm
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+<img width="342" height="342" alt="image" src="https://github.com/user-attachments/assets/00177857-cbbf-4421-a880-09133a3cd9be" />
 
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
+6. Select the frontvertical plane and click on Create Sketch. Draw the outer semicircular
+arch profile using the Arc tool with radius RI IO mm. Position it atthe centre of the base
+according to the front view.
 
-7.	Use extrude option to convert 3D model from sketch
+7. using the Line tool, draw the inner rectangular opening with a width Of 120 mm.
+Complete the arch profile according to the given front view.
 
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
+8. Click on Finish Sketch and use Extrude to extend the arch profile across the width Of 150
+mm. Select Join to connect it with the base plate.
 
+9. Select the top face of the arch and create a new sketch. Draw the required circular
+opening of diameter Ø20 mm at the centre, accordingto the top view.
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+10. Click on Finish Sketch and use Extrude Cut to create the Ø20 mm hole through the
+arch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
+11. Use pull feauture to pull the side to closethe gap
+<img width="490" height="561" alt="image" src="https://github.com/user-attachments/assets/213f6124-ac81-4dfa-9330-68e4e3e2a288" />
+
+12. Check the completed model usingthetop, front and rightviews. Make sure the
+dimensions and openings match the given orthographic drawing.
+
+13. Finally save the component.
+
+14. Switch to the Drawing workspace and select the option to create a new drawing from
+the completed design.
+
+15. Choose the required drawing sheet size and place the base view of the model on the
+sheet.
+
+16. Select the Projected View tool and click on the base view to generate the required
+orthographic projections.
+
+17. Move the projected views to their proper positions to obtain the front, top and side
+views of the model.
+
+18. Adjust the spacing and alignment of the projected views so that they are clearly visible
+on the drawing sheet.
+
+19. Add the necessary dimensions using the Dimension tool wherever required
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
 
 ## OUTPUT:
+<img width="587" height="307" alt="image" src="https://github.com/user-attachments/assets/b3580085-db85-4ea5-bee5-517e1615f64b" />
+
+<img width="1012" height="717" alt="image" src="https://github.com/user-attachments/assets/7bf83665-d552-4d9e-82f3-df693c20c5a9" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
